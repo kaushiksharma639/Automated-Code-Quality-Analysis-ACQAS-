@@ -162,7 +162,7 @@ Copy-Item .env.example .env
 docker compose up -d --build
 ```
 
-Then open **http://localhost:8080/**. To pull a prebuilt image published by CI instead of building locally, set `ACQAS_IMAGE=ghcr.io/<owner>/<repo>:latest` in `.env` and run `docker compose pull && docker compose up -d`.
+Then open **http://localhost:8080/**. To pull a prebuilt image published by CI instead of building locally, set `ACQAS_IMAGE=ghcr.io/<owner>/acqas:latest` in `.env` and run `docker compose pull && docker compose up -d`.
 
 ---
 
